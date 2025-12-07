@@ -1,4 +1,4 @@
 * [Home](Home-page)
 * Deployment
- * [](Requirements)
- * [](Guide)
+ * [Requirements](Requirements)
+ * [Guide](Guide)
